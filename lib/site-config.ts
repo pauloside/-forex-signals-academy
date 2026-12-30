@@ -11,6 +11,7 @@ export const siteConfig = {
     { label: "Market Insights", href: "#markets" },
     { label: "About", href: "#mission" },
     { label: "Pricing", href: "#pricing" },
+    { label: "FAQ", href: "#faq" },
   ],
   footerNav: [
     { label: "Home", href: "#home" },
@@ -18,6 +19,7 @@ export const siteConfig = {
     { label: "Academy", href: "#academy" },
     { label: "About", href: "#mission" },
     { label: "Pricing", href: "#pricing" },
+    { label: "FAQ", href: "#faq" },
     { label: "Contact", href: "#contact" },
   ],
   legal: [
