@@ -5,18 +5,18 @@ import { Eyebrow, SectionTitle } from "@/components/ui/section-heading"
 const principles = [
   {
     icon: Crosshair,
-    title: "Accurate Signals Based on Analysis",
-    body: "Every idea is grounded in technical structure and macro context, with clearly defined risk parameters.",
+    title: "Analysis-Led Signals",
+    body: "Trade ideas are presented with technical context and clearly defined risk parameters, so members can understand the reasoning.",
   },
   {
     icon: BookOpen,
-    title: "Comprehensive Trading Education",
-    body: "Structured learning paths that take you from market fundamentals to disciplined execution.",
+    title: "Practical Trading Education",
+    body: "Structured learning paths that take you from market fundamentals to more disciplined planning and execution.",
   },
   {
     icon: Globe2,
-    title: "A Growing Global Community",
-    body: "Traders from around the world sharing perspective, accountability and steady progress.",
+    title: "A Supportive Trading Community",
+    body: "A place to exchange perspectives, ask questions and build more consistent learning habits alongside other traders.",
   },
 ]
 
@@ -43,12 +43,12 @@ export function Mission() {
           <div data-reveal className="flex flex-col gap-6">
             <Eyebrow>Our Mission</Eyebrow>
             <SectionTitle>
-              Knowledge. Discipline. <span className="italic text-brown">Profitability.</span>
+              Knowledge. Discipline. <span className="italic text-brown">Better Decisions.</span>
             </SectionTitle>
             <p className="max-w-lg text-lg leading-relaxed text-muted-foreground text-pretty">
               We bring together carefully prepared Forex signals, practical trading education and a supportive
-              community — so you can understand the reasoning behind every move and build the discipline that
-              long-term trading demands.
+              community — so you can understand the reasoning behind market ideas and develop a more disciplined
+              approach to trading.
             </p>
           </div>
 
