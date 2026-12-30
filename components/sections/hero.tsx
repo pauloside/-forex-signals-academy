@@ -3,10 +3,13 @@ import { ButtonLink } from "@/components/ui/button-link"
 
 export function Hero() {
   return (
-    <section id="home" className="relative overflow-hidden bg-background pt-28 lg:flex lg:min-h-[100svh] lg:items-center lg:pt-20">
+    <section
+      id="home"
+      className="relative flex flex-col overflow-hidden bg-background pt-28 pb-8 lg:min-h-[100svh] lg:flex-row lg:items-center lg:pt-20 lg:pb-0"
+    >
       <div
         data-hero-media
-        className="relative order-last mx-5 mt-12 aspect-[4/3] overflow-hidden rounded-xl md:mx-8 lg:absolute lg:inset-0 lg:m-0 lg:aspect-auto lg:rounded-none"
+        className="relative order-2 mx-5 mt-12 aspect-[4/3] overflow-hidden rounded-xl md:mx-8 lg:order-none lg:absolute lg:inset-0 lg:m-0 lg:aspect-auto lg:rounded-none"
       >
         <Image
           src="/images/hero-bull-globe.png"
@@ -23,7 +26,7 @@ export function Hero() {
         />
       </div>
 
-      <div className="relative z-10 mx-auto w-full max-w-7xl px-5 md:px-8">
+      <div className="relative z-10 order-1 mx-auto w-full max-w-7xl px-5 md:px-8 lg:order-none">
         <div className="flex max-w-xl flex-col gap-7">
           <p data-hero-eyebrow className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.3em] text-brown">
             <span aria-hidden="true" className="h-px w-10 bg-gold" />
