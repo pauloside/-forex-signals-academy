@@ -1,9 +1,9 @@
 export const siteConfig = {
   name: "ForexElite",
   shortName: "FE",
-  tagline: "Premium Forex Signals & Trading Academy",
+  tagline: "Forex Signals & Trading Academy",
   description:
-    "Premium Forex signals, expert market analysis and world-class trading education — built on knowledge, discipline and long-term growth.",
+    "Forex signals, market analysis and practical trading education — built around knowledge, discipline and informed decision-making.",
   nav: [
     { label: "Home", href: "#home" },
     { label: "Signals", href: "#signals" },
