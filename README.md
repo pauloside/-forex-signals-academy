@@ -1,134 +1,142 @@
 # Forex Signals & Trading Academy
 
-A premium digital platform for Forex market education, structured trading signals, market insights, and trader community access.
+A premium Forex signals, market analysis, trading education, and trader-community platform. The working brand name is **ForexElite** and can be changed centrally before launch.
 
-> **Project status:** Visual direction and prototype phase. The production website and trading-related integrations have not started.
+> **Current status:** Homepage prototype in review. The V0-generated implementation is on the `v0/forexelite-homepage` branch. The `main` branch has intentionally not been updated or published as production while the prototype is being reviewed.
 
-## Project vision
+## Product vision
 
-Build a trustworthy, premium Forex education and signals brand serving traders in Nigeria and internationally. The platform will combine:
+Create a trustworthy platform for beginner and experienced traders in Nigeria and international markets. The platform is intended to bring together:
 
-- Structured Forex trading signals and market analysis.
-- Recorded courses and live mentorship.
+- Structured Forex signals with clear entries, stop-loss levels, targets, and analysis.
+- Market insights and educational explanations.
+- Recorded trading courses and live mentorship.
 - A free Telegram community and a paid VIP Telegram channel.
-- Clear membership information and Nigerian/international payment options.
-- A strong emphasis on trading education, risk management, and transparency.
+- Membership options and Nigerian/international payment support.
 
-The platform must never promise guaranteed profits or imply that illustrative examples are live trading recommendations.
+The experience should help visitors understand the markets and make more informed decisions. It must not promise profits, imply trading is risk-free, or present illustrative data as live recommendations.
 
-## Design direction
+## Brand and visual direction
 
-The visual design will be approved before production website development begins.
+The current visual direction is **luxury editorial fintech**: warm, welcoming, polished, and credible rather than flashy or casino-like.
 
-- **Visual identity:** Deep black with metallic gold accents.
-- **Imagery:** Realistic Forex charts and financial-market photography.
-- **Typography:** Elegant editorial display typography paired with a clean, readable sans-serif.
-- **Overall feel:** A luxury financial publication combined with a sophisticated trading institution and modern fintech product.
-- **Motion:** Cinematic but restrained transitions, image reveals, staggered typography, subtle parallax, and scroll-triggered section entrances.
-- **Accessibility and performance:** Responsive layouts, reduced-motion support, readable contrast, and lightweight effects.
+### Colour palette
 
-### Initial design tokens
+| Role | Value |
+| --- | --- |
+| Warm ivory / primary background | `#F7F2EA` |
+| Soft cream | `#EFE6DA` |
+| Midnight navy | `#101D32` |
+| Deep brown | `#603E1E` |
+| Champagne gold | `#C5A46D` |
+| Pale gold | `#F1D9A8` |
+| Gold highlight | `#FFC34D` |
+| White | `#FFFFFF` |
+| Primary text | `#182437` |
+| Secondary text | `#65616A` |
 
-| Token | Value |
-|---|---|
-| Primary background | `#080808` |
-| Secondary surface | `#121212` |
-| Metallic gold | `#C5A052` |
-| Light gold | `#E2C47F` |
-| Primary text | `#F4F0E8` |
-| Secondary text | `#888888` |
+Ivory and cream should lead the visual system. Navy provides contrast for selected premium sections and trading panels. Gold is a restrained accent for details, highlights, and selected calls to action—not a dominant page background.
 
-Suggested type pairing: **Cormorant Garamond** for editorial headlines and **Manrope** for body copy and trading data. These choices can be refined during visual prototyping.
+### Typography and imagery
 
-## Planned website experience
+- **Display:** Cormorant Garamond or a similar elegant editorial serif.
+- **Body and data:** Manrope or a similarly clear sans-serif.
+- Use realistic financial-market imagery, carefully art-directed 3D financial objects, and clear illustrative chart visuals.
+- Do not use human presenters, influencer portraits, or mascot characters.
+- The current hero concept uses a sculptural bull and financial globe as visual metaphors.
 
-### Homepage sections
+## Homepage structure
 
 1. Header and navigation
-2. Cinematic Forex-focused hero
-3. Brand philosophy and trading approach
-4. Markets covered
-5. Trading signals and sample signal format
-6. Forex academy and mentorship
-7. Analysis methodology and risk management
-8. Performance transparency
-9. Membership options: free community and VIP
-10. Genuine testimonials and community proof
-11. Final community call to action
-12. Footer, contact details, and risk disclosure
+2. Hero: “Master the Markets. Elevate Your Perspective.”
+3. Mission and educational approach
+4. Markets covered: XAU/USD, EUR/USD, GBP/USD, and AUD/USD
+5. Trading signals with clearly labelled illustrative sample data
+6. Forex academy: recorded courses, live mentorship, and learning resources
+7. Free community and VIP membership
+8. Testimonials (real member feedback only; placeholders must be replaced)
+9. Final community call to action
+10. Footer and risk statement
 
-### Planned pages
+Additional pages planned: About, Signals, Academy, Market Insights, Pricing, FAQ, Contact, Risk Disclosure, Terms, and Privacy.
 
-- Home
-- About
-- Signals
-- Academy
-- Market Insights
-- Pricing
-- FAQ
-- Contact
-- Risk Disclosure
-- Terms and Privacy
+## Motion and interaction direction
 
-## Product and business requirements
+Use **GSAP and ScrollTrigger** as the primary animation system. The current prototype includes a GSAP motion layer for:
 
-- **Audience:** Nigeria and international markets.
-- **Signal delivery:** Telegram.
-- **Community:** Free Telegram community and paid VIP channel.
-- **Education:** Recorded courses and live mentorship.
-- **Payments:** Support for Nigerian and international customers; providers to be selected.
-- **Markets of interest:** XAU/USD (Gold), EUR/USD, GBP/USD, AUD/USD, and other instruments to be confirmed.
+- Navigation and hero entrance choreography.
+- Staggered headline and supporting-copy reveals.
+- Scroll-triggered section and card entrances.
+- Image-mask reveals.
+- Subtle parallax.
+- SVG chart-line and candlestick animation.
+
+Motion should feel cinematic but restrained. Keep it performant, avoid distracting effects, and respect `prefers-reduced-motion`. Selective Three.js / React Three Fiber effects may be considered later if they materially improve the experience; do not add 3D dependencies just for decoration.
+
+## Markets and signal content
+
+Initial instruments of interest:
+
+- XAU/USD — Gold
+- EUR/USD — Euro / US Dollar
+- GBP/USD — Pound / US Dollar
+- AUD/USD — Australian Dollar
+
+Other instruments may be added after confirmation. Signal examples on the public site must be clearly labelled as illustrative and must not be mistaken for live trade recommendations.
 
 ## Trust, accuracy, and risk standards
 
-- Never fabricate trading results, win rates, account balances, testimonials, or member counts.
-- Clearly label sample signals and mock market data as illustrative.
-- Publish performance information only when supported by verifiable records and a defined reporting period.
-- Where performance is shown, explain the methodology and include relevant risk context such as losses, drawdown, and risk/reward.
-- Do not promise profits or describe trading as risk-free.
-- Include an appropriate risk disclosure and encourage users to understand the risks before trading.
+- Never invent trading results, win rates, account balances, testimonials, or member counts.
+- Do not use unsupported claims such as guaranteed returns or “risk-free” trading.
+- Publish performance information only when backed by verifiable records and a defined reporting period.
+- If performance is published, explain the methodology and include relevant context such as losses, drawdown, and risk/reward.
+- Keep sample signals and mock market data visibly labelled as illustrative.
+- Include a clear risk disclosure. Trading involves risk and past performance does not guarantee future results.
 
-## Proposed technology
+## Technology
 
-The final implementation stack is expected to use:
+The current prototype uses:
 
-- Next.js with the App Router
+- Next.js App Router
 - TypeScript
-- Tailwind CSS
-- GSAP and ScrollTrigger for the main motion system
-- Neon PostgreSQL if/when persistent application data is required
-- Vercel for hosting and deployment
+- Tailwind CSS v4
+- React
+- GSAP and ScrollTrigger
+- Lucide icons
+- pnpm
 
-The stack can be adjusted if the approved prototype reveals a better approach.
+Potential future services:
+
+- Vercel hosting and deployment
+- Neon PostgreSQL if persistent application data is needed
+- Secure authentication and membership management
+- Telegram bot integration
+- Nigerian and international payment providers
+
+The final stack and providers should be confirmed before production integrations begin.
 
 ## Security and integrations
 
-- Telegram bot credentials must remain server-side and must never be committed to this repository.
-- VIP access should be granted and revoked by a secure backend after verified payment and membership checks.
-- Payment status and membership status must be validated server-side.
+- Telegram bot tokens and payment credentials must remain server-side.
 - Never commit API keys, bot tokens, passwords, private customer data, or production environment files.
-- Use environment variables and provide only a safe example environment file if needed.
+- VIP Telegram access should be granted or revoked by a secure backend after verified payment and membership checks.
+- Payment and membership status must be validated server-side.
+- Use environment variables and a safe `.env.example` only when integrations are introduced.
 
-## Development approach
+## Development workflow
 
-The project will proceed in deliberate stages:
+1. **Visual prototype:** Establish the design, layout, imagery, and motion.
+2. **Review:** Check desktop and mobile layouts, content accuracy, accessibility, and animation quality.
+3. **Approval:** Agree on the homepage before treating it as the production design.
+4. **Frontend development:** Refine the approved prototype into maintainable production components.
+5. **Additional pages:** Build the remaining public-facing pages.
+6. **Integrations:** Add Telegram, payments, authentication, and data storage only after requirements are confirmed.
+7. **Quality assurance:** Test responsiveness, accessibility, performance, security, and content.
+8. **Production release:** Merge reviewed work into `main` and deploy only when explicitly approved.
 
-1. **Visual exploration:** Create the homepage look and feel, test the black-and-gold art direction, typography, imagery, layouts, and motion.
-2. **Visual review:** Review desktop and mobile previews, make revisions, and obtain approval before building the production website.
-3. **Frontend implementation:** Build the approved design as a maintainable responsive website.
-4. **Additional pages:** Add the academy, signals, insights, pricing, FAQ, contact, and legal pages.
-5. **Backend and integrations:** Implement Telegram membership, payments, and any required database/authentication features.
-6. **Quality assurance:** Test accessibility, responsiveness, performance, security, and content accuracy.
-7. **Deployment:** Configure production environment variables and deploy through Vercel.
+## Repository branches
 
-**Important:** Do not skip the visual approval stage or start backend/payment integration before the public-facing design and requirements have been agreed.
+- `main`: production/base branch; keep unchanged until the prototype is approved.
+- `v0/forexelite-homepage`: current V0-generated homepage prototype and active visual-review branch.
 
-## Current phase
-
-**Phase 1 — Visual exploration and prototype.**
-
-The immediate deliverable is a high-fidelity visual prototype for the homepage. It is a design-validation exercise, not yet the production website. The prototype should make it possible to judge the page composition, responsive behaviour, typography, imagery, and motion before implementation begins.
-
-## Repository
-
-https://github.com/pauloside/-forex-signals-academy
+Repository: https://github.com/pauloside/-forex-signals-academy
