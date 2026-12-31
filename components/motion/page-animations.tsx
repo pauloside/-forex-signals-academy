@@ -29,6 +29,42 @@ export function PageAnimations() {
         .from("[data-hero-line]", { yPercent: 115, duration: 1.15, stagger: 0.14 }, 0.55)
         .from("[data-hero-fade]", { y: 22, autoAlpha: 0, duration: 0.9, stagger: 0.1 }, 1.05)
 
+      // Let the hero artwork travel through the opening scene as the visitor scrolls.
+      // The same scrubbed movement is enabled at desktop and mobile widths.
+      const heroVisual = document.querySelector<HTMLElement>("[data-hero-scroll-visual]")
+      const heroSection = document.querySelector<HTMLElement>(".hero-shell")
+      if (heroVisual && heroSection) {
+        gsap.to(heroVisual, {
+          yPercent: 18,
+          scale: 1.16,
+          ease: "none",
+          scrollTrigger: {
+            trigger: heroSection,
+            start: "top top",
+            end: "bottom top",
+            scrub: 1.15,
+            invalidateOnRefresh: true,
+          },
+        })
+      }
+
+      const heroOrbit = document.querySelector<HTMLElement>("[data-hero-scroll-orbit]")
+      if (heroOrbit && heroSection) {
+        gsap.to(heroOrbit, {
+          y: 110,
+          rotation: 22,
+          scale: 1.08,
+          ease: "none",
+          scrollTrigger: {
+            trigger: heroSection,
+            start: "top top",
+            end: "bottom top",
+            scrub: 1.4,
+            invalidateOnRefresh: true,
+          },
+        })
+      }
+
       gsap.utils.toArray<HTMLElement>("[data-reveal]").forEach((el) => {
         gsap.from(el, {
           y: 40,
