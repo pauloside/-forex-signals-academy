@@ -6,28 +6,29 @@ const markets = [
   {
     symbol: "XAU/USD",
     name: "Gold",
-    note: "The classic safe-haven, shaped by rates, risk sentiment and the dollar.",
+    note: "A closely watched market shaped by rates, risk sentiment and the US dollar.",
     image: "/images/market-gold.png",
     alt: "Polished gold bullion bars stacked under soft light",
+    focus: "Primary focus",
   },
   {
     symbol: "EUR/USD",
     name: "Euro",
-    note: "The world's most traded pair, led by ECB and Federal Reserve policy.",
+    note: "The euro against the US dollar.",
     image: "/images/market-eur.png",
     alt: "Euro banknotes and coins arranged on a dark surface",
   },
   {
     symbol: "GBP/USD",
     name: "Pound",
-    note: "Cable — known for decisive moves around UK data and BoE decisions.",
+    note: "Sterling against the US dollar.",
     image: "/images/market-gbp.png",
     alt: "British pound sterling notes and coins in warm light",
   },
   {
     symbol: "AUD/USD",
     name: "Australian Dollar",
-    note: "A commodity-linked major, sensitive to global growth and China demand.",
+    note: "The Australian dollar against the US dollar.",
     image: "/images/market-aud.png",
     alt: "Australian dollar banknotes and coins on a refined surface",
   },
@@ -41,38 +42,44 @@ export function Markets() {
           <div className="flex max-w-2xl flex-col gap-6">
             <Eyebrow>Markets Covered</Eyebrow>
             <SectionTitle>
-              Opportunities across the <span className="italic text-brown">global markets.</span>
+              A focused view of the <span className="italic text-brown">global markets.</span>
             </SectionTitle>
           </div>
           <p className="max-w-sm leading-relaxed text-muted-foreground">
-            Focused coverage of the instruments we know best — analysed with the same depth, every session.
+            Explore the instruments at the centre of our market commentary and educational analysis.
           </p>
         </div>
 
-        <ul data-stagger className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {markets.map((m) => (
+        <ul data-stagger className="grid gap-4 lg:grid-cols-12 lg:grid-rows-2">
+          {markets.map((market, index) => (
             <li
-              key={m.symbol}
-              className="group relative flex aspect-[4/5] flex-col justify-end overflow-hidden rounded-xl bg-navy shadow-[0_20px_40px_-28px_rgb(16_29_50/0.6)] transition-[translate,box-shadow] duration-500 hover:-translate-y-1.5 hover:shadow-[0_32px_60px_-28px_rgb(16_29_50/0.75)]"
+              key={market.symbol}
+              className={index === 0
+                ? "group relative min-h-[25rem] overflow-hidden rounded-2xl bg-navy lg:col-span-6 lg:row-span-2 lg:min-h-[38rem]"
+                : "group relative min-h-[18rem] overflow-hidden rounded-2xl bg-navy sm:min-h-[20rem] lg:col-span-3 lg:min-h-0"}
             >
               <Image
-                src={m.image || "/placeholder.svg"}
-                alt={m.alt}
+                src={market.image}
+                alt={market.alt}
                 fill
-                sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
-                className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                sizes={index === 0 ? "(min-width: 1024px) 50vw, 100vw" : "(min-width: 1024px) 25vw, 50vw"}
+                className="object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.06]"
               />
-              <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-navy via-navy/55 to-transparent" />
-              <div className="relative flex flex-col gap-3 p-6 text-navy-foreground">
-                <div className="flex items-center justify-between">
-                  <span className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-pale">{m.name}</span>
-                  <ArrowUpRight
-                    aria-hidden="true"
-                    className="size-5 text-gold transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                  />
-                </div>
-                <h3 className="font-serif text-4xl font-medium tracking-tight">{m.symbol}</h3>
-                <p className="text-sm leading-relaxed text-navy-foreground/75">{m.note}</p>
+              <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-[#081321] via-[#081321]/55 to-[#081321]/5 transition-opacity duration-700 group-hover:opacity-90" />
+              <div className="absolute inset-x-0 top-0 flex items-center justify-between p-5 md:p-6">
+                <span className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#E5C58C]">
+                  {market.focus ?? market.name}
+                </span>
+                <span className="flex size-9 items-center justify-center rounded-full border border-white/25 text-white/80 transition-all duration-500 group-hover:border-[#D9B77D] group-hover:bg-[#D9B77D] group-hover:text-[#081321]">
+                  <ArrowUpRight className="size-4" aria-hidden="true" />
+                </span>
+              </div>
+              <div className="absolute inset-x-0 bottom-0 flex flex-col gap-2 p-5 md:p-6">
+                <span className="font-mono text-[10px] tracking-[0.2em] text-white/45">0{index + 1} / MARKET</span>
+                <h3 className={index === 0 ? "font-serif text-5xl font-medium tracking-tight text-white md:text-6xl" : "font-serif text-3xl font-medium tracking-tight text-white md:text-4xl"}>
+                  {market.symbol}
+                </h3>
+                <p className="max-w-sm text-sm leading-relaxed text-white/65">{market.note}</p>
               </div>
             </li>
           ))}
