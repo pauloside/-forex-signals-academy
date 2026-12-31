@@ -229,3 +229,84 @@ body {
     animation: none !important;
   }
 }
+
+
+/* Horizontal market showcase: a seamless editorial ticker on desktop,
+   with native swipe-and-snap browsing on touch screens. */
+.market-marquee-viewport {
+  overflow: hidden;
+  width: 100%;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 3.5%, #000 96.5%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 3.5%, #000 96.5%, transparent 100%);
+}
+
+.market-marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 1.25rem;
+  animation: market-marquee-drift 46s linear infinite;
+  will-change: transform;
+}
+
+.market-marquee-viewport:hover .market-marquee-track,
+.market-marquee-viewport:focus-within .market-marquee-track {
+  animation-play-state: paused;
+}
+
+.market-marquee-list {
+  display: flex;
+  flex: none;
+  gap: 1.25rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.market-slide {
+  box-shadow: 0 18px 55px rgb(16 29 50 / 0.12);
+}
+
+@keyframes market-marquee-drift {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
+}
+
+@media (max-width: 767px) {
+  .market-marquee-viewport {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -webkit-mask-image: none;
+    mask-image: none;
+    padding-inline: 1.25rem;
+  }
+
+  .market-marquee-viewport::-webkit-scrollbar { display: none; }
+
+  .market-marquee-track {
+    width: max-content;
+    animation: none;
+    gap: 1rem;
+  }
+
+  .market-marquee-list {
+    gap: 1rem;
+  }
+
+  .market-marquee-list[aria-hidden="true"] {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .market-marquee-viewport {
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  .market-marquee-track { animation: none !important; }
+  .market-marquee-list[aria-hidden="true"] { display: none; }
+}
