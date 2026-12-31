@@ -43,7 +43,7 @@ Ivory and cream should lead the visual system. Navy provides contrast for select
 - **Body and data:** Manrope or a similarly clear sans-serif.
 - Use realistic financial-market imagery, carefully art-directed 3D financial objects, and clear illustrative chart visuals.
 - Do not use human presenters, influencer portraits, or mascot characters.
-- The current hero concept uses a sculptural bull and financial globe as visual metaphors.
+- The hero now uses a cinematic midnight market-observatory treatment: the existing sculptural bull and financial globe image is layered with restrained orbital geometry, a subtle market grid, and floating market-focus information. The visual system uses CSS 3D transforms and the existing GSAP entrance layer; it does not yet use a real-time WebGL model.
 
 ## Homepage structure
 
@@ -54,7 +54,7 @@ Ivory and cream should lead the visual system. Navy provides contrast for select
 5. Trading signals with clearly labelled illustrative sample data
 6. Forex academy: recorded courses, live mentorship, and learning resources
 7. Free community and VIP membership
-8. Testimonials (real member feedback only; placeholders must be replaced)
+8. The ForexElite approach: context, risk awareness, and continued learning
 9. Final community call to action
 10. Footer and risk statement
 
