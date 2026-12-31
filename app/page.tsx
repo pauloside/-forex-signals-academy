@@ -5,7 +5,7 @@ import { Markets } from "@/components/sections/markets"
 import { Signals } from "@/components/sections/signals"
 import { Academy } from "@/components/sections/academy"
 import { Membership } from "@/components/sections/membership"
-import { Testimonials } from "@/components/sections/testimonials"
+import { Approach } from "@/components/sections/approach"
 import { Faq } from "@/components/sections/faq"
 import { FinalCta } from "@/components/sections/final-cta"
 import { SiteFooter } from "@/components/site-footer"
@@ -22,7 +22,7 @@ export default function Home() {
         <Signals />
         <Academy />
         <Membership />
-        <Testimonials />
+        <Approach />
         <Faq />
         <FinalCta />
       </main>
