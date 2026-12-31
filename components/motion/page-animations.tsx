@@ -48,23 +48,6 @@ export function PageAnimations() {
         })
       }
 
-      const heroOrbit = document.querySelector<HTMLElement>("[data-hero-scroll-orbit]")
-      if (heroOrbit && heroSection) {
-        gsap.to(heroOrbit, {
-          y: 110,
-          rotation: 22,
-          scale: 1.08,
-          ease: "none",
-          scrollTrigger: {
-            trigger: heroSection,
-            start: "top top",
-            end: "bottom top",
-            scrub: 1.4,
-            invalidateOnRefresh: true,
-          },
-        })
-      }
-
       gsap.utils.toArray<HTMLElement>("[data-reveal]").forEach((el) => {
         gsap.from(el, {
           y: 40,
