@@ -115,8 +115,8 @@ export function Markets() {
       <div className="relative z-10 mx-auto max-w-7xl px-5 md:px-8">
         <div data-reveal className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
           <div className="flex max-w-2xl flex-col gap-5">
-            <Eyebrow><span className="text-[#D9B77D]">Markets Covered</span></Eyebrow>
-            <SectionTitle>
+            <Eyebrow tone="light"><span className="text-[#D9B77D]">Markets Covered</span></Eyebrow>
+            <SectionTitle tone="light">
               A universe of <span className="italic text-[#D9B77D]">opportunity.</span>
             </SectionTitle>
           </div>
