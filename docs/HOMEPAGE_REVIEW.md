@@ -70,3 +70,13 @@ This branch is a review/quality pass only. Do not merge into `main` or publish t
 - The Vercel commit status was still pending at the time of this review.
 - A local install, lint, production build, and visual browser review have not been run in this environment. Do not mark the design pass production-ready until those checks and a real preview review are complete.
 - `main` has not been changed or merged.
+
+
+## Hero visibility and scroll choreography correction — 2026-12-31
+
+- Increased the existing bull-and-globe artwork's visual prominence on desktop, tablet and mobile; reduced the dark overlay that had been suppressing it.
+- Kept the artwork as a full-bleed hero layer behind the text rather than hiding the main visual on smaller screens.
+- Added a ScrollTrigger-scrubbed parallax movement to the artwork so it travels through the hero as the visitor scrolls.
+- Preserved the ambient orbit effects and the existing reduced-motion handling.
+- This is scroll-driven movement of the existing artwork, not a rigged/animated bull model or a WebGL 3D scene. A genuinely animated 3D subject would require an appropriate model/animation asset and a separate implementation pass.
+- Changes were pushed to `build/homepage-quality-pass`. Netlify deployment and real-device visual QA have not yet been confirmed.
