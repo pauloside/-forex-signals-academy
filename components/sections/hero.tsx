@@ -19,7 +19,8 @@ export function Hero() {
           src="/images/hero-bull-globe.png"
           alt="A sculptural gold bull beside a world globe, representing the global financial markets"
           fill
-          priority
+          loading="eager"
+          fetchPriority="high"
           sizes="100vw"
           className="object-cover object-[72%_center]"
         />
