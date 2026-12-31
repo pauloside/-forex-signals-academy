@@ -80,3 +80,13 @@ This branch is a review/quality pass only. Do not merge into `main` or publish t
 - Preserved the ambient orbit effects and the existing reduced-motion handling.
 - This is scroll-driven movement of the existing artwork, not a rigged/animated bull model or a WebGL 3D scene. A genuinely animated 3D subject would require an appropriate model/animation asset and a separate implementation pass.
 - Changes were pushed to `build/homepage-quality-pass`. Netlify deployment and real-device visual QA have not yet been confirmed.
+
+
+## Generated bull hero video integration — 2026-12-31
+
+- Replaced the static hero artwork layer with the uploaded `/videos/forexelite-bull-hero.mp4` asset.
+- Video is muted, inline, autoplaying and looping; the existing bull-and-globe image remains the poster and static fallback.
+- The video is placed behind the hero copy and retains the scroll-scrubbed parallax treatment on its containing visual layer.
+- Visitors with reduced-motion enabled, or a browser data-saving preference, receive the static poster instead of autoplay video.
+- The implementation uses the supplied rendered video, not an interactive 3D model. The scroll effect moves the video layer; it does not scrub the footage frame-by-frame.
+- The MP4's presence and repository size were confirmed. Its frames, actual playback, production build, mobile playback and Netlify preview have not yet been independently verified in this environment.
