@@ -60,7 +60,7 @@ body {
 }
 
 .hero-scene {
-  z-index: -2;
+  z-index: 0;
   overflow: hidden;
 }
 
@@ -86,7 +86,7 @@ body {
 }
 
 .hero-orbit-stage {
-  z-index: -1;
+  z-index: 1;
   right: clamp(1rem, 8vw, 9rem);
   top: 48%;
   width: min(49vw, 650px);
