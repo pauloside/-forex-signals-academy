@@ -1,6 +1,6 @@
-import Image from "next/image"
 import { ArrowDownRight, ArrowUpRight, Activity, ShieldCheck } from "lucide-react"
 import { ButtonLink } from "@/components/ui/button-link"
+import { HeroVideo } from "@/components/sections/hero-video"
 
 const heroFacts = [
   ["Market focus", "Gold & major pairs"],
@@ -16,15 +16,7 @@ export function Hero() {
     >
       <div className="hero-scene absolute inset-0" data-hero-media>
         <div className="hero-image-travel absolute inset-[-8%_0]" data-hero-scroll-visual>
-          <Image
-            src="/images/hero-bull-globe.png"
-            alt="A sculptural gold bull beside a world globe, representing the global financial markets"
-            fill
-            loading="eager"
-            fetchPriority="high"
-            sizes="100vw"
-            className="object-cover object-[68%_center]"
-          />
+          <HeroVideo />
         </div>
         <div className="hero-vignette absolute inset-0" aria-hidden="true" />
         <div className="hero-grid-lines absolute inset-0" aria-hidden="true" />
