@@ -48,3 +48,25 @@ Base reviewed: `work/mobile-hero-layout`, derived from the V0 homepage prototype
 ## Release rule
 
 This branch is a review/quality pass only. Do not merge into `main` or publish to production until the owner has reviewed the actual preview and explicitly approved it.
+
+
+## Cinematic homepage pass — 2026-12-31
+
+### Design changes applied
+- Reframed the hero as a midnight market-observatory scene using the existing bull-and-globe artwork.
+- Added layered orbital geometry, subtle grid texture, warm metallic highlights, and restrained floating market-focus panels.
+- Reworked the header to transition from a transparent dark-hero state to a readable ivory scrolled state.
+- Rebuilt the market showcase as an asymmetric editorial composition rather than four identical cards.
+- Replaced placeholder testimonial copy on the homepage with an original ForexElite approach section focused on market context, risk awareness, and learning.
+
+### Implementation notes
+- Uses the existing Next.js, Tailwind, GSAP and image setup; no new runtime dependencies were added.
+- Orbital motion is CSS 3D-transform-based, not a real-time WebGL scene. A true interactive 3D model remains a possible later enhancement if it adds meaningful value and can be kept performant.
+- Reduced-motion overrides are included for the new ambient orbital effects.
+- Existing signal sample data remains explicitly illustrative.
+
+### Verification status
+- GitHub writes succeeded on `build/homepage-quality-pass`.
+- The Vercel commit status was still pending at the time of this review.
+- A local install, lint, production build, and visual browser review have not been run in this environment. Do not mark the design pass production-ready until those checks and a real preview review are complete.
+- `main` has not been changed or merged.
