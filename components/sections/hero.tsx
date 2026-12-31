@@ -15,20 +15,22 @@ export function Hero() {
       className="hero-shell relative isolate flex min-h-[100svh] flex-col justify-center overflow-hidden pt-28 pb-12 text-[#F7F2EA] lg:pt-24"
     >
       <div className="hero-scene absolute inset-0" data-hero-media>
-        <Image
-          src="/images/hero-bull-globe.png"
-          alt="A sculptural gold bull beside a world globe, representing the global financial markets"
-          fill
-          loading="eager"
-          fetchPriority="high"
-          sizes="100vw"
-          className="object-cover object-[72%_center]"
-        />
+        <div className="hero-image-travel absolute inset-[-8%_0]" data-hero-scroll-visual>
+          <Image
+            src="/images/hero-bull-globe.png"
+            alt="A sculptural gold bull beside a world globe, representing the global financial markets"
+            fill
+            loading="eager"
+            fetchPriority="high"
+            sizes="100vw"
+            className="object-cover object-[68%_center]"
+          />
+        </div>
         <div className="hero-vignette absolute inset-0" aria-hidden="true" />
         <div className="hero-grid-lines absolute inset-0" aria-hidden="true" />
       </div>
 
-      <div className="hero-orbit-stage pointer-events-none absolute" aria-hidden="true">
+      <div className="hero-orbit-stage pointer-events-none absolute" data-hero-scroll-orbit aria-hidden="true">
         <span className="hero-orbit hero-orbit--outer" data-hero-orbit />
         <span className="hero-orbit hero-orbit--middle" />
         <span className="hero-orbit hero-orbit--inner" />
