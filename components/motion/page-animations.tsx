@@ -24,7 +24,7 @@ export function PageAnimations() {
           { clipPath: "inset(0% 0% 0% 0%)", duration: 1.6, ease: "expo.inOut" },
           0.1,
         )
-        .from("[data-hero-media] img", { scale: 1.18, duration: 2.4, ease: "power2.out" }, 0.1)
+        .from("[data-hero-media] .hero-media-object", { scale: 1.18, duration: 2.4, ease: "power2.out" }, 0.1)
         .from("[data-hero-eyebrow]", { y: 16, autoAlpha: 0, duration: 0.8 }, 0.45)
         .from("[data-hero-line]", { yPercent: 115, duration: 1.15, stagger: 0.14 }, 0.55)
         .from("[data-hero-fade]", { y: 22, autoAlpha: 0, duration: 0.9, stagger: 0.1 }, 1.05)
